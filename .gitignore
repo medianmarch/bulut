@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.sqlite
+backend/uploads/
+frontend/node_modules/
+frontend/dist/
+.pytest_cache/
+.env
+
+# Ders teslim / kisisel rapor ve medya dosyalari
+*.pdf
+*.docx
+*.zip
+*.mp4
+*.mkv
+*.mov
+Yeni Metin Belgesi.txt
+sunum_ornek_ucus_telemetri.csv
+scripts/build_report_docx.py
+scripts/package_submission.py
+benchmarks/results/
+docs/AZURE_SANALLASTIRMA_KANITLARI.txt
+docs/diagrams_bw/
